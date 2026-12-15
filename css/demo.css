@@ -103,7 +103,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr)}
 .hf__bajada{margin:14px auto 24px;max-width:46ch;font-size:clamp(16px,1.45vw,19.5px);line-height:1.55;color:#F2F5F8}
 .olas{display:block;overflow:visible}
 .olas use{stroke-width:7;paint-order:stroke;vector-effect:non-scaling-stroke}
-.hf__olas{position:absolute;z-index:4;left:-16vw;width:126vw;bottom:clamp(14px,1.8vw,26px);height:clamp(64px,8.4vw,124px)}
+.hf__olas{position:absolute;z-index:4;left:-26vw;width:136vw;bottom:clamp(14px,1.8vw,26px);height:clamp(64px,8.4vw,124px)}
 .hf__olas .o2{display:none}
 .hf__olas .o1{fill:var(--arena);stroke:transparent}
 .hf__olas::after{content:none}
