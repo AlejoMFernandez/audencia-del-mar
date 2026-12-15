@@ -117,6 +117,8 @@
   "estWA": "Hola Audencia! Quiero reservar directo: {habitacion} del {llegada} al {salida} ({noches} noches, {huespedes} huéspedes). Soy {nombre}. Código {codigo}.",
   "comentario": "Comentario (edades de los chicos, hora de llegada…)",
   "estPedida": "¡Consulta enviada!",
-  "estPedidaSub": "Consulta {codigo}: {habitacion}, {llegada} → {salida}. El hotel te responde por WhatsApp con la disponibilidad y el precio."
+  "estPedidaSub": "Consulta {codigo}: {habitacion}, {llegada} → {salida}. El hotel te responde por WhatsApp con la disponibilidad y el precio.",
+  "estTitulo": "¿Cuándo vienen?",
+  "estHorarios": "Check-in desde las {desde} hs · salida hasta las {salida} hs"
  }
 }
