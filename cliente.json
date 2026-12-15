@@ -1,0 +1,122 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "audencia-del-mar",
+ "nombre": "Audencia Apart Hotel",
+ "pais": "UY",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "59899150827",
+ "instagram": "hotelaudencia",
+ "prefijoPedido": "AU",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo.svg",
+  "logoPanel": "img/logo-claro.svg",
+  "logoClaro": "img/logo-claro.svg",
+  "favicon": "img/iso.svg",
+  "isotipo": "img/iso.svg",
+  "colores": {
+   "fondo": "#F7F3EC",
+   "superficie": "#FFFFFF",
+   "texto": "#16304F",
+   "primario": "#2F5C9A",
+   "acento": "#A97D5A",
+   "borde": "#E3D9C8"
+  },
+  "fuentes": {
+   "titulos": "'Forum', 'Times New Roman', serif",
+   "texto": "'Fira Sans', system-ui, sans-serif",
+   "googleFonts": ""
+  },
+  "estilo": {
+   "forma": "recta",
+   "sombra": "suave",
+   "borde": "1px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": false,
+  "carrito": false,
+  "reservas": false,
+  "estadias": true,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "mar": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "mie": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "jue": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "vie": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "sab": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ],
+  "dom": [
+   [
+    "00:00",
+    "23:30"
+   ]
+  ]
+ },
+ "estadias": {
+  "habitaciones": [
+   {
+    "id": "apto",
+    "nombre": "Apartamento con vista al mar",
+    "descripcion": "Hasta 4 · cama doble grande y 2 sofás cama · cocina equipada",
+    "capacidad": 4,
+    "foto": "img/u/apto-1-s.webp"
+   }
+  ],
+  "tarifas": {
+   "base": {},
+   "temporadas": []
+  },
+  "sena": 0,
+  "minNoches": 1,
+  "maxNoches": 30,
+  "diasAdelante": 365,
+  "checkin": [
+   "14:00",
+   "22:00"
+  ],
+  "checkout": "11:00"
+ },
+ "textos": {
+  "estWA": "Hola Audencia! Quiero reservar directo: {habitacion} del {llegada} al {salida} ({noches} noches, {huespedes} huéspedes). Soy {nombre}. Código {codigo}.",
+  "comentario": "Comentario (edades de los chicos, hora de llegada…)",
+  "estPedida": "¡Consulta enviada!",
+  "estPedidaSub": "Consulta {codigo}: {habitacion}, {llegada} → {salida}. El hotel te responde por WhatsApp con la disponibilidad y el precio."
+ }
+}
